@@ -1,4 +1,11 @@
 package org.webrys.exception;
 
-public class CatalogUnavailableException {
+public class CatalogUnavailableException extends RuntimeException {
+    public CatalogUnavailableException(String message) {
+        super(message);
+    }
+
+    public CatalogUnavailableException(String message, Throwable cause) {
+        super(message, cause);
+    }
 }
