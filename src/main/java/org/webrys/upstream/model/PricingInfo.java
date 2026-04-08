@@ -1,4 +1,7 @@
 package org.webrys.upstream.model;
 
-public class PricingInfo {
+public record PricingInfo(
+        String currency,
+        String finalPrice
+) {
 }

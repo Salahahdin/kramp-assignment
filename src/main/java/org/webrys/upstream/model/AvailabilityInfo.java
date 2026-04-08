@@ -1,4 +1,6 @@
 package org.webrys.upstream.model;
 
-public class AvailabilityInfo {
+public record AvailabilityInfo(
+        Integer stockLevel
+) {
 }

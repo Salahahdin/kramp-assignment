@@ -1,4 +1,8 @@
 package org.webrys.upstream.model;
 
-public class CatalogInfo {
+public record CatalogInfo(
+        String name,
+        String description,
+        String language
+) {
 }

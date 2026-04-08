@@ -1,0 +1,18 @@
+server:
+  port: 0
+
+aggregator:
+  timeout-ms: 1000
+  mocks:
+    catalog:
+      latency-ms: 1
+      reliability: 1.0
+    pricing:
+      latency-ms: 1
+      reliability: 1.0
+    availability:
+      latency-ms: 1
+      reliability: 1.0
+    customer:
+      latency-ms: 1
+      reliability: 1.0

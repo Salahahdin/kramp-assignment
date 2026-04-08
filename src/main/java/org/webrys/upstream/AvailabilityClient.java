@@ -1,4 +1,7 @@
 package org.webrys.upstream;
 
-public class AvailabilityClient {
+import org.webrys.upstream.model.AvailabilityInfo;
+
+public interface AvailabilityClient {
+    AvailabilityInfo getAvailability(String productId, String market);
 }

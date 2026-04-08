@@ -1,2 +1,18 @@
 server:
   port: 8080
+
+aggregator:
+  timeout-ms: 350
+  mocks:
+    catalog:
+      latency-ms: 50
+      reliability: 0.999
+    pricing:
+      latency-ms: 80
+      reliability: 0.995
+    availability:
+      latency-ms: 100
+      reliability: 0.98
+    customer:
+      latency-ms: 60
+      reliability: 0.99

@@ -1,4 +1,7 @@
 package org.webrys.upstream.model;
 
-public class CustomerInfo {
+public record CustomerInfo(
+        String customerId,
+        String segment
+) {
 }

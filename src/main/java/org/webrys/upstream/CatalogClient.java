@@ -1,4 +1,7 @@
 package org.webrys.upstream;
 
-public class CatalogClient {
+import org.webrys.upstream.model.CatalogInfo;
+
+public interface CatalogClient {
+    CatalogInfo getCatalog(String productId, String market);
 }
